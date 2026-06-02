@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tatami Converter</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div id="sqroot">
+        <h1>ルート</h1>
+        <h3><input type="number" id="tsuboarea">坪</h3>
+        <button id="convertion" onclick="solveroot()">計算</button>
+        <h3><input type="number" id="meterarea" readonly>平方メートル</h3>
+        <h3><input type="number" id="sqside" readonly>メートル</h3>
+        </div>
+        <div id="container">
+            <h1>面積</h1>
+            <h3>建</h3>
+            <input type="number" id="tate">
+            <h3>横</h3>
+            <input type="number" id="yoko">
+            <br>
+            <button id="calculate" onclick="solvetatami()">計算</button>
+            <br>
+            <h3><input id="result">坪</h3>
+            <h3><input id="sqmeter">平方メートル</h3>
+        </div>
+        <script src="tsubo.js"></script>
+    </body>
+</html>
